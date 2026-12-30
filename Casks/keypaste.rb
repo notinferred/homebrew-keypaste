@@ -1,9 +1,9 @@
 cask "keypaste" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "45f26abe5676b014b8a05067f52d2390f22edb7f32d4fcf9da85b725e95997bc",
-         intel: "4536c042a6bb55244ec856b889c3a25f49e51d8809f3cc678d84f218ab5e769d"
+  version "1.1.1"
+  sha256 arm:   "18628d71ab2ec99d43f465c62dc2875eac48886293824ad77926c73a04b25d40",
+         intel: "7a432c65485f17e0f64acfdd27e887045e1878ac177da4d1dfccf59602a59484"
 
   url "https://dl.keypaste.com/v#{version}/keypaste-app-#{version}-osx-#{arch}.dmg"
   name "keypaste"
