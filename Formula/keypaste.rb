@@ -3,9 +3,9 @@ class Keypaste < Formula
   homepage "https://keypaste.com/"
   # Apple silicon's archive is the formula's own url, since an on_macos block may hold none; on_intel and on_linux
   # name the others. It names the version itself, as Ruby reads #{version} here before the version line sets it.
-  url "https://dl.keypaste.com/v1.1.1/keypaste-1.1.1-osx-arm64.tar.gz"
-  version "1.1.1"
-  sha256 "d5192ddb8a29339d232d7a5fd0576d3be0bf52603b18199152635d28cfbc8a6d"
+  url "https://dl.keypaste.com/v1.1.2/keypaste-1.1.2-osx-arm64.tar.gz"
+  version "1.1.2"
+  sha256 "0d10303c811ba8fb4912cdeaa346b2aefb847e10ccbc0eb15e8fc56243fdf5d2"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -20,19 +20,19 @@ class Keypaste < Formula
 
     on_intel do
       url "https://dl.keypaste.com/v#{version}/keypaste-#{version}-osx-x64.tar.gz"
-      sha256 "e68d3ff220569b0413a5b07b65e94e49ed73480f8e986043cacdf756c72269d9"
+      sha256 "b70c22c19dee332d02efd2f7e4dd34a256e38b2c2a7d3ca8bb4de21f89566ee1"
     end
   end
 
   on_linux do
     on_intel do
       url "https://dl.keypaste.com/v#{version}/keypaste-#{version}-linux-x64.tar.gz"
-      sha256 "fea1e4afd4759f48d9ae196ea90a4da3cc03a22a69b2e3a48ea6d0807a0f5208"
+      sha256 "3e1131fe9b1589d467205fe06ce4e481e2a9f2506c31d6c0ba966e2ee26114a2"
     end
 
     on_arm do
       url "https://dl.keypaste.com/v#{version}/keypaste-#{version}-linux-arm64.tar.gz"
-      sha256 "10dd63e1d4d170ebba1667bef7672849f2d9d80d874706be0aa7c9dc84cecf87"
+      sha256 "3de5cf96f941012e488b3f87ca3ed7593ef581504efde5f40877d9b533c99597"
     end
   end
 
